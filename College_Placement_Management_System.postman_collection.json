@@ -1,0 +1,175 @@
+{
+	"info": {
+		"_postman_id": "c1f72890-8812-482a-963a-bc81736412ab",
+		"name": "College Placement Management System",
+		"description": "Postman collection for Major Project 3 - College Placement Management System REST APIs.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Students",
+			"item": [
+				{
+					"name": "Get All Students",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/placement/students",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"students"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Student",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Arun\",\n    \"email\": \"arun@gmail.com\",\n    \"phoneNumber\": \"9876543210\",\n    \"department\": \"CSBS\",\n    \"cgpa\": 8.7,\n    \"graduationYear\": 2027\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/placement/students",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"students"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Companies",
+			"item": [
+				{
+					"name": "Get All Companies",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/placement/companies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"companies"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Company",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"ABC Technologies\",\n    \"email\": \"hr@abc.com\",\n    \"location\": \"Bangalore\",\n    \"packageOffered\": 6.5,\n    \"jobRole\": \"Java Developer\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/placement/companies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"companies"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Placement Drives",
+			"item": [
+				{
+					"name": "Get All Drives",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/placement/drives",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"drives"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Drive",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"companyName\": \"ABC Technologies\",\n    \"driveDate\": \"2026-09-10\",\n    \"jobRole\": \"Java Developer\",\n    \"eligibilityCGPA\": 7.5,\n    \"location\": \"Bangalore\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/placement/drives",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"placement",
+								"drives"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
